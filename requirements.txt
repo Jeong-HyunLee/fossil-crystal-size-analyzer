@@ -1,0 +1,8 @@
+# Statistical analysis environment - Simonet Roda et al. (2026, Palaeontology)
+# Python 3.11 (originally run on Google Colab). Versions per manuscript Section 2.4.
+scikit-learn>=1.6,<1.7
+scipy>=1.15,<1.16
+numpy
+pandas
+matplotlib
+openpyxl

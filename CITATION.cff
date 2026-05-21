@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated paper."
+title: "fossil-crystal-size-analyzer: statistical analysis code for crystal-size and crystal-shape fabrics in Tubiphytes and Archaeolithoporella"
+type: software
+version: 1.0.0
+date-released: "2026-05-21"
+license: MIT
+repository-code: "https://github.com/Jeong-HyunLee/fossil-crystal-size-analyzer"
+keywords:
+  - EBSD
+  - Gaussian mixture model
+  - crystal size distribution
+  - biomineralisation
+  - Tubiphytes
+  - Archaeolithoporella
+authors:
+  - given-names: Mar
+    family-names: "Simonet Roda"
+    affiliation: "Chungnam National University; Korea University"
+  - given-names: Daeyeong
+    family-names: Kim
+    affiliation: "Korea Polar Research Institute"
+  - given-names: Hyungi
+    family-names: Lee
+    affiliation: "Chungnam National University"
+  - given-names: Pablo
+    family-names: Forjanes
+    affiliation: "Complutense University of Madrid; GFZ Helmholtz Centre for Geosciences"
+  - given-names: "Sun Young"
+    family-names: Park
+    affiliation: "Korea Institute of Geoscience and Mineral Resources (KIGAM)"
+  - given-names: Jeong-Hyun
+    family-names: Lee
+    affiliation: "Chungnam National University"
+    email: jeonghyunlee@cnu.ac.kr
+preferred-citation:
+  type: article
+  title: "Crystallographic fingerprinting of biomineralisation pathways in Permian calcified microproblematica Tubiphytes and Archaeolithoporella"
+  journal: Palaeontology
+  year: 2026
+  authors:
+    - given-names: Mar
+      family-names: "Simonet Roda"
+    - given-names: Daeyeong
+      family-names: Kim
+    - given-names: Hyungi
+      family-names: Lee
+    - given-names: Pablo
+      family-names: Forjanes
+    - given-names: "Sun Young"
+      family-names: Park
+    - given-names: Jeong-Hyun
+      family-names: Lee

@@ -1,0 +1,15 @@
+{
+  "title": "fossil-crystal-size-analyzer: statistical analysis code for crystal-size and crystal-shape fabrics in Tubiphytes and Archaeolithoporella",
+  "description": "Code for the Gaussian mixture model crystal-size analysis and aspect-ratio hypothesis tests in Simonet Roda et al. (2026), Palaeontology (Section 2.4; Table S1). Python 3.11, scikit-learn 1.6, SciPy 1.15. Input datasets are archived separately in Dryad.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Simonet Roda, Mar", "affiliation": "Chungnam National University; Korea University"},
+    {"name": "Kim, Daeyeong", "affiliation": "Korea Polar Research Institute"},
+    {"name": "Lee, Hyungi", "affiliation": "Chungnam National University"},
+    {"name": "Forjanes, Pablo", "affiliation": "Complutense University of Madrid; GFZ Helmholtz Centre for Geosciences"},
+    {"name": "Park, Sun Young", "affiliation": "Korea Institute of Geoscience and Mineral Resources (KIGAM)"},
+    {"name": "Lee, Jeong-Hyun", "affiliation": "Chungnam National University"}
+  ],
+  "keywords": ["EBSD", "Gaussian mixture model", "crystal size distribution", "biomineralisation", "Tubiphytes", "Archaeolithoporella", "Permian", "Capitan Reef"]
+}
